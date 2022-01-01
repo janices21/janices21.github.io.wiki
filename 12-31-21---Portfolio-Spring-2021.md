@@ -1,0 +1,4 @@
+Welcome to the janices21.github.io wiki!
+Reflecting on 2021, I realized that I accomplished so much but yet it felt so little. I wanted to start this new year as truly living in the present. I also wanted to start actually praising myself when I deserved it. So with that, I am committed to updating my portfolio. It doesn't look the best right now but it is something. This is is also to help me understand what Github is and how I can use it for potential projects. 
+
+I mean, I seriously struggled with even getting this on to Github so that was feat in it of itself. But I can't wait to share this with people and celebrate my big and small wins. 
